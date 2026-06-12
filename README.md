@@ -1,3 +1,5 @@
+# live Demo
+https://healthcareaisystem-txrvsxwt6facxvjtiqswji.streamlit.app/
 # AI-Powered Healthcare Prediction & Resource Management System
 
 Streamlit multipage starter project with role-specific login flows and JSON file storage.
