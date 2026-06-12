@@ -1,0 +1,13 @@
+{
+  "departments": [
+    "Cardiology",
+    "Neurology",
+    "General Medicine",
+    "ICU",
+    "Emergency",
+    "Radiology"
+  ],
+  "shifts": [],
+  "staff": [],
+  "transactions": []
+}

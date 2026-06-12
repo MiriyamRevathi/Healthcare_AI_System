@@ -1,0 +1,50 @@
+[
+  {
+    "created_at": "2026-06-12T08:33:13.455842+00:00",
+    "email": "admin@healthcare.local",
+    "id": "f4fa8949-49b3-4dd4-9e37-0a6985f97e34",
+    "name": "System Administrator",
+    "password_hash": "$2b$12$GQzoPyrqy8irq5V6eQ.seOjIEKaP9/ztouVMTNcs6NNLFohx1nxCS",
+    "role": "admin"
+  },
+  {
+    "created_at": "2026-06-12T09:03:33.289290+00:00",
+    "email": "miriyamrevathi4@gmail.com",
+    "id": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "name": "Revathi",
+    "password_hash": "$2b$12$CDyRYHKuWH9De7.fzbfMIuvUNOWWym2o.AmCDGriH6I5mGcvM8.eO",
+    "role": "patient"
+  },
+  {
+    "created_at": "2026-06-12T10:01:14.658382+00:00",
+    "email": "qwert5ry6tu76y@gmail.com",
+    "id": "48d86c12-bde9-4336-94af-4ce0357a706a",
+    "name": "revathi",
+    "password_hash": "$2b$12$tWcSv1TGadmfASDfhjJQb.MlUmEt10JvcgleFugjJqI4Et0Pm26tO",
+    "role": "doctor"
+  },
+  {
+    "created_at": "2026-06-12T10:08:03.190447+00:00",
+    "email": "qwertyu@gmail.com",
+    "id": "6dd60638-5876-4e5e-a4b7-a930f7423179",
+    "name": "kanoj",
+    "password_hash": "$2b$12$RxUuR4T.jZiRf2Cp0dOlauqtRvOyvsAD8MIaeYXpHGgLckJkJtZXq",
+    "role": "doctor"
+  },
+  {
+    "created_at": "2026-06-12T16:00:50.317908+00:00",
+    "email": "qwertyui@gmail.com",
+    "id": "76730fd3-761e-4e7c-bec4-ae13d6add8a8",
+    "name": "revathi",
+    "password_hash": "$2b$12$0nv4VLw3ODaP/iutTguGf.KfgUzjCGf9iIT.OH52eABkOn4Kdkfti",
+    "role": "doctor"
+  },
+  {
+    "created_at": "2026-06-12T16:36:22.222114+00:00",
+    "email": "llkjhgfdsa@gmail.com",
+    "id": "797b4a00-1e34-4aeb-adeb-7e29f099d05d",
+    "name": "kanoj",
+    "password_hash": "$2b$12$Yp/9Y3AslLmiW/r8KF7Eu.2rTROM4gIgezubr78zZv4S2wVHgJ0Ga",
+    "role": "doctor"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "available_days": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "available_time_slots": [
+      "09:30-10:00",
+      "10:00-10:30",
+      "10:30-11:00"
+    ],
+    "created_at": "2026-06-12T10:02:10.050610+00:00",
+    "department": "1234567",
+    "doctor_id": "DOC-C5A55E72",
+    "experience_years": 0,
+    "full_name": "revathi",
+    "id": "c7feafe5-6425-4ff6-b192-f2cd8d445e10",
+    "qualification": "1234567",
+    "specialization": "1234567",
+    "updated_at": "2026-06-12T10:02:28.777901+00:00",
+    "user_id": "48d86c12-bde9-4336-94af-4ce0357a706a"
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "created_at": "2026-06-12T09:21:22.304702+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "id": "bf98e545-9e09-4193-95ca-d6f87c4fd6c9",
+    "inputs": {
+      "age": 40,
+      "glucose": 100,
+      "systolic_bp": 123
+    },
+    "model_version": "starter-rule-v1",
+    "risk_score": 60
+  },
+  {
+    "created_at": "2026-06-12T09:22:09.441129+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "d2b39f6a-37b9-454a-ac8b-b8d6fa877212",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 120,
+      "bmi": 25.0,
+      "cholesterol": 190,
+      "family_history": "No",
+      "gender": "Female",
+      "glucose": 100,
+      "smoking_status": "No"
+    },
+    "prediction_type": "disease_risk",
+    "results": [
+      {
+        "disease_key": "diabetes",
+        "model_available": true,
+        "predicted_disease": "Diabetes",
+        "probability_score": 36.06,
+        "risk_level": "Medium"
+      },
+      {
+        "disease_key": "heart_disease",
+        "model_available": true,
+        "predicted_disease": "Heart Disease",
+        "probability_score": 7.06,
+        "risk_level": "Low"
+      },
+      {
+        "disease_key": "kidney_disease",
+        "model_available": true,
+        "predicted_disease": "Kidney Disease",
+        "probability_score": 7.4,
+        "risk_level": "Low"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-06-12T16:02:46.535303+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "id": "e7e37147-77d6-466f-a8dd-d9044d9ae2a5",
+    "inputs": {
+      "age": 40,
+      "glucose": 100,
+      "systolic_bp": 120
+    },
+    "model_version": "starter-rule-v1",
+    "risk_score": 60
+  },
+  {
+    "created_at": "2026-06-12T16:13:34.620121+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "id": "306d7ffd-8bfc-4250-bc6a-1036a3f00d3a",
+    "inputs": {
+      "age": 40,
+      "glucose": 100,
+      "systolic_bp": 120
+    },
+    "model_version": "starter-rule-v1",
+    "risk_score": 60
+  },
+  {
+    "created_at": "2026-06-12T16:13:35.132953+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "id": "fedbc8b9-e12f-4774-8b73-368759d9a603",
+    "inputs": {
+      "age": 40,
+      "glucose": 100,
+      "systolic_bp": 120
+    },
+    "model_version": "starter-rule-v1",
+    "risk_score": 60
+  },
+  {
+    "created_at": "2026-06-12T16:33:34.264044+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "9e2714ab-2e7d-48c5-8ca0-e18a51c6867d",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 128,
+      "bmi": 25.70000000000001,
+      "cholesterol": 196,
+      "family_history": "No",
+      "gender": "Female",
+      "glucose": 106,
+      "smoking_status": "Yes"
+    },
+    "prediction_type": "disease_risk",
+    "results": [
+      {
+        "disease_key": "diabetes",
+        "model_available": true,
+        "predicted_disease": "Diabetes",
+        "probability_score": 41.31,
+        "risk_level": "Medium"
+      },
+      {
+        "disease_key": "heart_disease",
+        "model_available": true,
+        "predicted_disease": "Heart Disease",
+        "probability_score": 9.97,
+        "risk_level": "Low"
+      },
+      {
+        "disease_key": "kidney_disease",
+        "model_available": true,
+        "predicted_disease": "Kidney Disease",
+        "probability_score": 9.83,
+        "risk_level": "Low"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-06-12T16:33:34.384839+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "5842db1e-df21-4ecf-bf45-f2d2783bcad4",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 128,
+      "bmi": 25.70000000000001,
+      "cholesterol": 196,
+      "family_history": "No",
+      "gender": "Female",
+      "glucose": 106,
+      "smoking_status": "Yes"
+    },
+    "prediction_type": "disease_risk",
+    "results": [
+      {
+        "disease_key": "diabetes",
+        "model_available": true,
+        "predicted_disease": "Diabetes",
+        "probability_score": 41.31,
+        "risk_level": "Medium"
+      },
+      {
+        "disease_key": "heart_disease",
+        "model_available": true,
+        "predicted_disease": "Heart Disease",
+        "probability_score": 9.97,
+        "risk_level": "Low"
+      },
+      {
+        "disease_key": "kidney_disease",
+        "model_available": true,
+        "predicted_disease": "Kidney Disease",
+        "probability_score": 9.83,
+        "risk_level": "Low"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-06-12T16:33:35.489117+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "dc8de627-9d59-4a28-8ca9-6e71b74345ad",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 128,
+      "bmi": 25.70000000000001,
+      "cholesterol": 196,
+      "family_history": "No",
+      "gender": "Female",
+      "glucose": 106,
+      "smoking_status": "Yes"
+    },
+    "prediction_type": "disease_risk",
+    "results": [
+      {
+        "disease_key": "diabetes",
+        "model_available": true,
+        "predicted_disease": "Diabetes",
+        "probability_score": 41.31,
+        "risk_level": "Medium"
+      },
+      {
+        "disease_key": "heart_disease",
+        "model_available": true,
+        "predicted_disease": "Heart Disease",
+        "probability_score": 9.97,
+        "risk_level": "Low"
+      },
+      {
+        "disease_key": "kidney_disease",
+        "model_available": true,
+        "predicted_disease": "Kidney Disease",
+        "probability_score": 9.83,
+        "risk_level": "Low"
+      }
+    ]
+  },
+  {
+    "created_at": "2026-06-12T16:33:37.034887+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "a57d78a4-8bde-4610-9d53-6c6bc92517f4",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 128,
+      "bmi": 25.70000000000001,
+      "cholesterol": 196,
+      "family_history": "No",
+      "gender": "Female",
+      "glucose": 106,
+      "smoking_status": "Yes"
+    },
+    "prediction_type": "disease_risk",
+    "results": [
+      {
+        "disease_key": "diabetes",
+        "model_available": true,
+        "predicted_disease": "Diabetes",
+        "probability_score": 41.31,
+        "risk_level": "Medium"
+      },
+      {
+        "disease_key": "heart_disease",
+        "model_available": true,
+        "predicted_disease": "Heart Disease",
+        "probability_score": 9.97,
+        "risk_level": "Low"
+      },
+      {
+        "disease_key": "kidney_disease",
+        "model_available": true,
+        "predicted_disease": "Kidney Disease",
+        "probability_score": 9.83,
+        "risk_level": "Low"
+      }
+    ]
+  }
+]

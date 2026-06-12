@@ -1,0 +1,18 @@
+{
+  "expected_stay": {
+    "mae": 0.6428,
+    "r2_score": 0.953
+  },
+  "icu_requirement": {
+    "accuracy": 1.0,
+    "roc_auc": 1.0
+  },
+  "readmission_risk": {
+    "mae": 4.2653,
+    "r2_score": 0.9553
+  },
+  "recovery_probability": {
+    "mae": 2.1701,
+    "r2_score": 0.9811
+  }
+}

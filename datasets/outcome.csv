@@ -1,0 +1,31 @@
+age,gender,disease_type,blood_pressure,glucose,cholesterol,bmi,previous_hospitalizations,severity_score,recovery_probability,icu_requirement,readmission_risk,expected_stay
+24,Female,Diabetes,112,92,172,22.4,0,2,91,0,8,2
+31,Male,Heart Disease,124,98,198,25.8,0,3,86,0,12,3
+45,Female,Kidney Disease,138,132,218,29.1,1,5,71,0,28,5
+58,Male,Heart Disease,158,146,268,32.7,2,8,48,1,61,9
+63,Female,Kidney Disease,166,182,256,34.4,3,9,39,1,74,11
+37,Female,Diabetes,122,116,192,26.2,0,3,84,0,16,3
+52,Male,Diabetes,148,178,242,33.8,2,7,55,1,53,8
+69,Male,Heart Disease,176,158,304,36.1,4,10,27,1,82,14
+42,Female,Respiratory,130,104,205,27.5,1,4,78,0,21,4
+55,Male,Respiratory,152,128,236,31.6,2,7,58,1,49,7
+29,Female,Kidney Disease,116,88,174,23.0,0,2,93,0,7,2
+47,Male,Diabetes,142,154,228,30.4,1,6,66,0,38,6
+61,Female,Heart Disease,164,142,276,33.2,3,8,43,1,68,10
+34,Male,Respiratory,120,95,184,24.9,0,3,88,0,11,3
+73,Female,Kidney Disease,184,204,292,37.5,5,10,22,1,88,15
+39,Female,Diabetes,126,120,199,27.2,1,4,80,0,24,4
+50,Male,Heart Disease,150,130,248,30.9,2,7,57,1,55,8
+66,Female,Respiratory,170,148,265,35.0,3,9,36,1,76,12
+28,Male,Diabetes,114,90,169,22.8,0,2,94,0,6,2
+44,Female,Heart Disease,136,112,214,28.6,1,5,73,0,31,5
+57,Male,Kidney Disease,156,166,238,32.4,2,8,49,1,63,9
+62,Female,Diabetes,162,190,251,34.8,3,9,41,1,70,11
+36,Male,Respiratory,122,101,188,25.4,0,3,87,0,13,3
+49,Female,Kidney Disease,144,136,222,29.8,1,6,64,0,42,6
+71,Male,Heart Disease,180,170,310,36.9,5,10,24,1,86,15
+33,Female,Diabetes,118,96,181,24.1,0,2,90,0,9,2
+46,Male,Respiratory,140,118,215,28.9,1,5,72,0,34,5
+59,Female,Heart Disease,160,150,272,33.6,3,8,45,1,67,10
+53,Male,Kidney Disease,154,160,240,31.9,2,7,54,1,57,8
+41,Female,Diabetes,132,128,207,27.8,1,4,77,0,26,4

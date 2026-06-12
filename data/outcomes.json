@@ -1,0 +1,89 @@
+[
+  {
+    "created_at": "2026-06-12T09:04:10.795509+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "0695bc8b-925d-4420-a512-00fab9159a52",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 125,
+      "bmi": 25.0,
+      "cholesterol": 190,
+      "disease_type": "Diabetes",
+      "gender": "Female",
+      "glucose": 110,
+      "previous_hospitalizations": 0,
+      "severity_score": 4
+    },
+    "result": {
+      "expected_stay": 4.2,
+      "icu_probability": 4.2,
+      "icu_requirement": "No",
+      "icu_risk_level": "Low",
+      "model_available": true,
+      "readmission_risk": 24.41,
+      "readmission_risk_level": "Low",
+      "recovery_level": "Low",
+      "recovery_probability": 77.71
+    }
+  },
+  {
+    "created_at": "2026-06-12T16:33:58.701706+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "35d92974-50fe-4605-a93e-9e140944985d",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 125,
+      "bmi": 25.0,
+      "cholesterol": 190,
+      "disease_type": "Diabetes",
+      "gender": "Female",
+      "glucose": 110,
+      "previous_hospitalizations": 0,
+      "severity_score": 5
+    },
+    "result": {
+      "expected_stay": 4.4,
+      "icu_probability": 4.2,
+      "icu_requirement": "No",
+      "icu_risk_level": "Low",
+      "model_available": true,
+      "readmission_risk": 25.0,
+      "readmission_risk_level": "Low",
+      "recovery_level": "Low",
+      "recovery_probability": 77.13
+    }
+  },
+  {
+    "created_at": "2026-06-12T16:34:06.138724+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "created_by_role": "patient",
+    "id": "a1a1800e-fd82-486a-8a3c-e4201900cae2",
+    "inputs": {
+      "age": 45,
+      "blood_pressure": 125,
+      "bmi": 25.0,
+      "cholesterol": 190,
+      "disease_type": "Diabetes",
+      "gender": "Female",
+      "glucose": 110,
+      "previous_hospitalizations": 0,
+      "severity_score": 5
+    },
+    "result": {
+      "expected_stay": 4.4,
+      "icu_probability": 4.2,
+      "icu_requirement": "No",
+      "icu_risk_level": "Low",
+      "model_available": true,
+      "readmission_risk": 25.0,
+      "readmission_risk_level": "Low",
+      "recovery_level": "Low",
+      "recovery_probability": 77.13
+    }
+  }
+]

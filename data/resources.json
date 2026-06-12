@@ -1,0 +1,81 @@
+{
+  "allocations": [],
+  "requests": [],
+  "resources": [
+    {
+      "allocated": 0,
+      "critical_threshold": 5,
+      "id": "general_beds",
+      "low_stock_threshold": 15,
+      "name": "General Beds",
+      "total": 100,
+      "unit": "beds"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 2,
+      "id": "icu_beds",
+      "low_stock_threshold": 8,
+      "name": "ICU Beds",
+      "total": 25,
+      "unit": "beds"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 2,
+      "id": "ventilators",
+      "low_stock_threshold": 5,
+      "name": "Ventilators",
+      "total": 15,
+      "unit": "units"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 10,
+      "id": "oxygen_units",
+      "low_stock_threshold": 25,
+      "name": "Oxygen Units",
+      "total": 120,
+      "unit": "units"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 5,
+      "id": "wheelchairs",
+      "low_stock_threshold": 12,
+      "name": "Wheelchairs",
+      "total": 40,
+      "unit": "chairs"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 3,
+      "id": "medical_equipment",
+      "low_stock_threshold": 10,
+      "name": "Medical Equipment",
+      "total": 50,
+      "unit": "items"
+    },
+    {
+      "allocated": 0,
+      "critical_threshold": 2,
+      "id": "resource_4d7f7d7b",
+      "low_stock_threshold": 5,
+      "name": "",
+      "total": 0,
+      "unit": "units"
+    }
+  ],
+  "transactions": [
+    {
+      "action": "Add Resource",
+      "created_at": "2026-06-12T10:03:56.120594+00:00",
+      "created_by": "f4fa8949-49b3-4dd4-9e37-0a6985f97e34",
+      "created_by_name": "System Administrator",
+      "created_by_role": "admin",
+      "id": "e2f587ab-d0a0-4422-a044-06429eec86a4",
+      "quantity": 0,
+      "resource_id": "resource_4d7f7d7b"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "created_at": "2026-06-12T09:22:32.600857+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "custom_treatment_plan": "",
+    "disclaimer": "This system provides decision-support recommendations and does not replace professional medical judgment.",
+    "disease": "Diabetes",
+    "doctor_notes": "",
+    "id": "9d264195-791e-40ff-aa84-f8135e80fd88",
+    "outcome_id": "0695bc8b-925d-4420-a512-00fab9159a52",
+    "patient_name": "Revathi",
+    "patient_user_id": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "prediction_id": "d2b39f6a-37b9-454a-ac8b-b8d6fa877212",
+    "probability_score": 36.06,
+    "recommendations": {
+      "Diagnostic Test Recommendation": [
+        "HbA1c Test",
+        "Fasting Blood Glucose Test"
+      ],
+      "Follow-up Recommendation": [
+        "Schedule follow-up in 2-4 weeks or sooner for high-risk symptoms.",
+        "Arrange routine follow-up and monitor symptoms closely."
+      ],
+      "Lifestyle Recommendations": [
+        "Blood Sugar Monitoring",
+        "Exercise Plan",
+        "Balanced low-glycemic diet"
+      ],
+      "Medication Guidance Disclaimer": [
+        "Medication decisions must be reviewed and prescribed by a licensed clinician."
+      ],
+      "Specialist Recommendation": [
+        "Endocrinologist"
+      ]
+    },
+    "risk_level": "Medium",
+    "symptoms": ""
+  },
+  {
+    "created_at": "2026-06-12T16:34:20.869772+00:00",
+    "created_by": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "created_by_name": "Revathi",
+    "custom_treatment_plan": "",
+    "disclaimer": "This system provides decision-support recommendations and does not replace professional medical judgment.",
+    "disease": "Diabetes",
+    "doctor_notes": "",
+    "id": "f1d66eb7-9d37-4c40-bd9d-a2cfccb45075",
+    "outcome_id": "a1a1800e-fd82-486a-8a3c-e4201900cae2",
+    "patient_name": "Revathi",
+    "patient_user_id": "ed2b484b-0634-47b9-af4c-b978103c0a86",
+    "prediction_id": "d2b39f6a-37b9-454a-ac8b-b8d6fa877212",
+    "probability_score": 36.06,
+    "recommendations": {
+      "Diagnostic Test Recommendation": [
+        "HbA1c Test",
+        "Fasting Blood Glucose Test"
+      ],
+      "Follow-up Recommendation": [
+        "Schedule follow-up in 2-4 weeks or sooner for high-risk symptoms.",
+        "Arrange routine follow-up and monitor symptoms closely."
+      ],
+      "Lifestyle Recommendations": [
+        "Blood Sugar Monitoring",
+        "Exercise Plan",
+        "Balanced low-glycemic diet"
+      ],
+      "Medication Guidance Disclaimer": [
+        "Medication decisions must be reviewed and prescribed by a licensed clinician."
+      ],
+      "Specialist Recommendation": [
+        "Endocrinologist"
+      ]
+    },
+    "risk_level": "Medium",
+    "symptoms": ""
+  }
+]
