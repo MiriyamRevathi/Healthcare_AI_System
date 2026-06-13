@@ -161,7 +161,7 @@ def _design_css() -> str:
             border-bottom: 1px solid rgba(220, 231, 239, 0.7);
         }
 
-        #MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stStatusWidget"] {
+        #MainMenu, footer, [data-testid="stDecoration"], [data-testid="stStatusWidget"] {
             visibility: hidden;
             height: 0;
         }
@@ -175,6 +175,18 @@ def _design_css() -> str:
             background: linear-gradient(180deg, #0f2235 0%, #123744 52%, #0e4f58 100%);
             border-right: 0;
             box-shadow: 8px 0 30px rgba(15, 34, 53, 0.16);
+            visibility: visible !important;
+        }
+
+        section[data-testid="stSidebar"] {
+            visibility: visible !important;
+        }
+
+        [data-testid="collapsedControl"] {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            pointer-events: auto !important;
         }
 
         [data-testid="stSidebar"] * {
@@ -189,10 +201,6 @@ def _design_css() -> str:
         [data-testid="stSidebar"] hr {
             border-color: rgba(234, 246, 248, 0.15);
             margin: 1rem 0;
-        }
-
-        [data-testid="stSidebarNav"] {
-            display: none;
         }
 
         [data-testid="stSidebar"] a,
@@ -266,22 +274,72 @@ def _design_css() -> str:
 
         .stButton > button,
         .stDownloadButton > button,
+        button[kind="primary"],
         [data-testid="stFormSubmitButton"] button {
             border-radius: 8px;
             border: 1px solid rgba(14, 116, 144, 0.18);
-            background: linear-gradient(135deg, #0e7490 0%, #0f9f7a 100%);
-            color: #ffffff;
-            font-weight: 750;
+            background: linear-gradient(135deg, #0f766e 0%, #0e7490 100%) !important;
+            background-color: #0f766e !important;
+            color: #ffffff !important;
+            font-weight: 700;
             min-height: 2.65rem;
             box-shadow: 0 12px 24px rgba(14, 116, 144, 0.18);
         }
 
         .stButton > button:hover,
         .stDownloadButton > button:hover,
+        button[kind="primary"]:hover,
         [data-testid="stFormSubmitButton"] button:hover {
             border-color: rgba(14, 116, 144, 0.35);
-            color: #ffffff;
+            background: linear-gradient(135deg, #115e59 0%, #155e75 100%) !important;
+            background-color: #115e59 !important;
+            color: #ffffff !important;
             transform: translateY(-1px);
+        }
+
+        .stButton > button:focus,
+        .stDownloadButton > button:focus,
+        button[kind="primary"]:focus,
+        [data-testid="stFormSubmitButton"] button:focus {
+            color: #ffffff !important;
+            box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.28), 0 12px 24px rgba(14, 116, 144, 0.18);
+        }
+
+        .stButton > button *,
+        .stDownloadButton > button *,
+        button[kind="primary"] *,
+        [data-testid="stFormSubmitButton"] button * {
+            color: #ffffff !important;
+            font-weight: 700 !important;
+        }
+
+        .stButton > button:hover *,
+        .stDownloadButton > button:hover *,
+        button[kind="primary"]:hover *,
+        [data-testid="stFormSubmitButton"] button:hover *,
+        .stButton > button:focus *,
+        .stDownloadButton > button:focus *,
+        button[kind="primary"]:focus *,
+        [data-testid="stFormSubmitButton"] button:focus * {
+            color: #ffffff !important;
+        }
+
+        .stButton > button:disabled,
+        .stDownloadButton > button:disabled,
+        button[kind="primary"]:disabled,
+        [data-testid="stFormSubmitButton"] button:disabled {
+            background: #5aa39e !important;
+            color: #ffffff !important;
+            opacity: 0.72;
+            box-shadow: none;
+        }
+
+        .stButton > button:disabled *,
+        .stDownloadButton > button:disabled *,
+        button[kind="primary"]:disabled *,
+        [data-testid="stFormSubmitButton"] button:disabled * {
+            color: #ffffff !important;
+            font-weight: 700 !important;
         }
 
         .stTextInput input,
@@ -471,8 +529,9 @@ def _design_css() -> str:
             border-radius: 999px;
             padding: 0.75rem 1rem;
             border: 1px solid rgba(255, 255, 255, 0.72);
-            background: linear-gradient(135deg, #0e7490 0%, #0f9f7a 100%);
-            color: #ffffff;
+            background: linear-gradient(135deg, #0f766e 0%, #0e7490 100%) !important;
+            background-color: #0f766e !important;
+            color: #ffffff !important;
             font-weight: 850;
             box-shadow: 0 18px 42px rgba(14, 116, 144, 0.36);
         }
@@ -480,9 +539,19 @@ def _design_css() -> str:
         div[data-testid="stPopover"] > button:hover,
         div[data-testid="stPopover"] button[kind="secondary"]:hover {
             border-color: #ffffff;
-            color: #ffffff;
+            background: linear-gradient(135deg, #115e59 0%, #155e75 100%) !important;
+            background-color: #115e59 !important;
+            color: #ffffff !important;
             transform: translateY(-2px);
             box-shadow: 0 22px 52px rgba(14, 116, 144, 0.42);
+        }
+
+        div[data-testid="stPopover"] > button *,
+        div[data-testid="stPopover"] button[kind="secondary"] *,
+        div[data-testid="stPopover"] > button:hover *,
+        div[data-testid="stPopover"] button[kind="secondary"]:hover * {
+            color: #ffffff !important;
+            font-weight: 700 !important;
         }
 
         div[data-testid="stPopoverBody"] {
